@@ -4,7 +4,7 @@ This is an in-progress repo to create digital versions State and Federal De-risk
 
 See the Federalist repo for more documentation and details on content management. 
 
-## SetUp
+## Setup
 
 ### Installation for development
 
