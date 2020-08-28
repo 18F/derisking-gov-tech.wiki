@@ -27,9 +27,19 @@ You can do this in the markdown file using the following syntax. This keeps a fu
 
 # Sidenav
 * Each guide contains a sidenav which lists out all of the chapters for that Guide
-* The sidenav always lists out all of the chapters, but the subnav within the sidenav is dependent on the chapter
-* Set `sidenav:` to the sidenav corresponding to the guide
-* The `subnav:` is unique to each chapter and lists out the subheadings (H3s) within that section
+* The sidenav always lists out all of the chapters, but the subnav within the sidenav is dependent on the chapter. For example
+```  
+  · Chapter 1
+  · Chapter 2
+     ° Section 1
+     ° Section 2
+     ° Section 3
+     ° Footnotes
+  · Chapter 3
+```
+
+* Set `sidenav:` front matter to the sidenav corresponding to the guide
+* The `subnav:` front matter is unique to each chapter and lists out the subheadings (`H3s`) within that section
 * Generating the subnav needs to be done by hand at the moment ( :/ ), but can be sped up by running the following script on a local version of the in-progress guide:
 ```
 let h3s = document.querySelectorAll('h3');
