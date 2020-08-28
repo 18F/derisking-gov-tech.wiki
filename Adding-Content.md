@@ -2,7 +2,7 @@ Though the theme is based on the Federalist-Jekyll starter kit, there are a numb
 
 # Hierarchy and navigation
 * Each guide is a top level nav item
-* Each chapter within a guide is it's own page
+* Each chapter within a guide is it's own page within the `_pages` folder
 * The first chapter is the landing page for the guide
 
 # Headings
