@@ -42,8 +42,9 @@ You can do this in the markdown file using the following syntax. This keeps a fu
 * The `subnav:` front matter is unique to each chapter and lists out the subheadings (`H3s`) within that section
 * Generating the subnav needs to be done by hand at the moment ( :/ ), but can be sped up by running the following script on a local version of the in-progress guide:
 ```
+
 let h3s = document.querySelectorAll('h3');
-let subNav;
+let subNav = "";
 for (let i = 0; i < h3s.length; i++) {
   let text = h3s[i].innerText;
   let regex = /[!"#$%&'()*+,-./:;<=>?@[\]^_`{|}~]/g;
@@ -54,8 +55,9 @@ for (let i = 0; i < h3s.length; i++) {
   let hrefPrefix = "  href: ";
   let subNavLink = textPrefix + cleanText + "\n" + hrefPrefix + "'#" + href + "'" + "\n";
   subNav +=  subNavLink;
-}
+  }
 console.log(subNav);
+
 ```
 Which will spit out the formatted text in the console for copy pasting — is this the best way to do it? Probably not, but works for now.
 
