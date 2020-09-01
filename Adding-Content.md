@@ -37,7 +37,7 @@ You can do this in the markdown file using the following syntax. This keeps a fu
      ° Footnotes
   · Chapter 3
 ```
-
+* The sidenav is created using the `navigation.yml` file under the `data` folder, and is labeled with the chapter title 
 * Set `sidenav:` front matter to the sidenav corresponding to the guide
 * The `subnav:` front matter is unique to each chapter and lists out the subheadings (`H3s`) within that section
 * Generating the subnav needs to be done by hand at the moment ( :/ ), but can be sped up by running the following script on a local version of the in-progress guide:
