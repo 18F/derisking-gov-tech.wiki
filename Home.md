@@ -34,7 +34,7 @@ site.
 
 ## Contributing
 
-See [CONTRIBUTING](CONTRIBUTING.md) for additional information.
+See [CONTRIBUTING](https://github.com/18F/derisking-gov-tech/blob/main/CONTRIBUTING.md) for additional information.
 
 ## Public domain
 
