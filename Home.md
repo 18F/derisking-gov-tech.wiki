@@ -15,6 +15,9 @@ Note that when built by Federalist, `npm run federalist` is used instead of the
 `build` script.
 
 ### Install dependencies and run app
+
+You will need version 2.7.* of Ruby. You may need to switch to this version with your Ruby version manager (e.g. `rvm use`).
+
     $ npm install
     $ bundle install
     $ npm start
